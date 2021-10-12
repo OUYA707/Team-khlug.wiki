@@ -8,5 +8,8 @@ Welcome to the Team- wiki!
 ## 그래서 스크립트를 실행시켜서 뭐할건데?
   기본적으로 쿠키 값 탈취가 있고 아직은 자바스크립트를 공부안해서 모르겠지만, 무엇이든 탈취할 수 있을 것 같다.
 
-
 > 여담으로 Stored-XSS를 Persistent-XSS라고 부르기도 하는데, 서버에 저장된 데이터가 삭제되지 않는 이상 Stored-XSS는 계속해서 공격에 이용될 수 있다. 그에 비해 Reflected-XSS는 일시적이어서 Stored-XSS를 Persistent-XSS라고 부르는 것 같다.
+
+DOM XSS도 있는데 얘는 홈페이지 URL을 통해서 공격하는거라고 한다(악성 URL) 일단 알아두기만 하장
+
+## XSS에 이용되는 대표적인 태그 5가지
