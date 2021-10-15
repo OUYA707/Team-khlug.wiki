@@ -14,8 +14,6 @@ DOM XSS도 있는데 얘는 홈페이지 URL을 통해서 공격하는거라고 
 
 ## XSS에 이용되는 대표적인 태그 5가지
 
-## XSS에 이용되는 대표적인 태그 5가지
-
 1. 가장 기본적인 태그 : <script></script>
 1-1 script 태그를 일차적으로 필터링하는 것을 우회하는 법 : <scr<script>ipt>alert("xss");</scr</script>ipt>
 2. HTML 태그1 이미지 태그 : <img>
